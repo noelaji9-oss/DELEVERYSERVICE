@@ -1,5 +1,5 @@
 # BU-COS 209 – Second Assignment
-## System Architecture (Member Two)
+## System Architecture 
 
 ### 1. Shape-of-System Decision and Rationale
 
